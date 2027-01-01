@@ -1,6 +1,6 @@
 # Tarea 6 · Usuarios, roles y privilegios · S08 ISP rural
 
-MariaDB 10.5 en la MV2 (CentOS Stream 9).
+MariaDB  MV2 (CentOS Stream 9).
 
 | Archivo | Qué hace | Cómo se ejecuta |
 |---|---|---|
@@ -11,4 +11,4 @@ MariaDB 10.5 en la MV2 (CentOS Stream 9).
 | `04_revision_privilegios.sql` | Revisión final de roles y privilegios | `sudo mariadb < 04_revision_privilegios.sql` |
 | `05_parte_d_ia.sql` | Verificación de la sentencia de la IA (Parte D) | `sudo mariadb`, línea por línea |
 
-Ningún archivo de este repositorio contiene contraseñas.
+
