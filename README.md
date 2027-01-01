@@ -55,4 +55,4 @@ Se comprobó la importación del esquema y la carga de datos en una base de prue
 
 ## Uso de inteligencia artificial
 
-ChatGPT se utilizó como apoyo para revisar el esquema, preparar datos sintéticos y orientar las pruebas de importación. Los resultados fueron comprobados en MariaDB.
+ChatGPT se utilizó como apoyo para revisar el esquema que este bien y tambien se uso para corregir datos .
